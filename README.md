@@ -1,7 +1,7 @@
 # Flavor Hub
 
 ## Overview
-Flavor Hub is a full-stack recipe sharing web application where users can register, log in, and explore delicious recipes. The application is built using Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript.
+Flavor Hub is a full-stack recipe sharing web application that allows users to register, log in, add recipes, browse recipes, submit reviews and ratings, manage their profiles, and explore recipes stored in MongoDB through a responsive and user-friendly interface.
 
 ## Features
 - User Registration & Login
@@ -30,7 +30,36 @@ package.json
 ```
 
 ## Screenshots
-*Screenshots will be added soon.*
+
+### Home Page (Light Mode)
+![Home Light](screenshots/homepage-light.png)
+
+### Home Page (Dark Mode)
+![Home Dark](screenshots/homepage-dark.png)
+
+### User Registration
+![Registration](screenshots/user-registration.png)
+
+### User Login
+![Login](screenshots/user-login.png)
+
+### Add New Recipe
+![Add Recipe](screenshots/add-recipe.png)
+
+### Recipe Listing
+![Recipe List](screenshots/recipe-list.png)
+
+### Recipe Details
+![Recipe Details](screenshots/recipe-details.png)
+
+### Review & Rating
+![Review](screenshots/review-rating.png)
+
+### User Settings
+![Settings](screenshots/settings-panel.png)
+
+### MongoDB Database
+![MongoDB](screenshots/mongodb-users.png)
 
 ## Future Enhancements
 - Recipe Categories
