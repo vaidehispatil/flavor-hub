@@ -12,6 +12,7 @@ Flavor Hub is a full-stack recipe sharing web application that allows users to r
 - Delete Recipes
 - MongoDB Database Integration
 - Responsive User Interface
+- Light & Dark Theme
 
 ## Technologies Used
 - HTML5
