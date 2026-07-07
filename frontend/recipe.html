@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlavorHub • Recipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Blurred background behind the focused card -->
+  <div class="background-blur" id="detailBackground"></div>
+
+  <div class="app focus-page">
+    <a href="index.html" class="back-link">← Back to all recipes</a>
+
+    <!-- Main recipe card (image + ingredients + instructions) -->
+    <div id="singleRecipeContainer"></div>
+
+    <!-- Reviews & Ratings section -->
+    <section class="reviews-section">
+      <div class="reviews-header">
+        <h2>Reviews & Ratings</h2>
+        <div class="rating-summary" id="ratingSummary">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+
+      <hr class="reviews-divider" />
+
+      <!-- Existing reviews -->
+      <div id="reviewsList"></div>
+
+      <hr class="reviews-divider" />
+
+      <!-- Write a review -->
+      <div class="review-form-wrapper">
+        <h3>Write a review</h3>
+        <p class="review-info">
+          Share your experience with this recipe. Your name can be left blank if you like.
+        </p>
+
+        <form id="reviewForm">
+          <div class="form-row">
+            <label for="reviewName">Your name (optional)</label>
+            <input id="reviewName" placeholder="Vaidehi, Anonymous, etc." />
+          </div>
+
+          <div class="form-row">
+            <label for="reviewRating">Rating</label>
+            <select id="reviewRating" required>
+              <option value="">Select rating</option>
+              <option value="5">⭐⭐⭐⭐⭐ – Amazing</option>
+              <option value="4">⭐⭐⭐⭐ – Very good</option>
+              <option value="3">⭐⭐⭐ – Good</option>
+              <option value="2">⭐⭐ – Okay</option>
+              <option value="1">⭐ – Not great</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="reviewComment">Comment</label>
+            <textarea
+              id="reviewComment"
+              rows="3"
+              placeholder="What did you like or dislike?"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="review-submit-btn">Submit review</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- Make sure this filename matches exactly -->
+  <script src="recipe-details.js"></script>
+</body>
+</html>

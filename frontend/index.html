@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlavorHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="background-blur background-blur-home"></div>
+
+<div class="app">
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="home-top-bar">
+    <!-- logo also scrolls to top -->
+    <div class="logo-area" id="logoHome">
+      <div class="logo-icon">🍽️</div>
+      <div class="logo-text">Flavor<span>Hub</span></div>
+    </div>
+
+    <div class="top-center">
+      <nav class="nav-links">
+        <span class="nav-link active" id="homeNav">Home</span>
+        <span class="nav-link" id="recipesNav">Recipes</span>
+
+        <!-- Categories with dropdown -->
+        <span class="nav-link nav-with-arrow" id="navCategories">
+          Categories
+          <span class="nav-arrow">▾</span>
+
+          <div class="nav-dropdown" id="categoryDropdown">
+            <button class="dropdown-item" data-category="All">All</button>
+            <button class="dropdown-item" data-category="Veg">Veg</button>
+            <button class="dropdown-item" data-category="Non-Veg">Non-Veg</button>
+          </div>
+        </span>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-search">
+        <input id="searchInput" placeholder="Search recipes..." />
+        <span class="nav-search-icon">🔍</span>
+      </div>
+
+      <div id="userBar" class="user-bar"></div>
+
+      <button id="settingsBtn" class="nav-icon-btn">⚙ Settings</button>
+
+      <button id="themeToggle" class="theme-toggle">🌙 Dark</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-kicker">Share & Discover</p>
+      <h1>Discover the taste<br>of the world</h1>
+      <p class="hero-sub">
+        Explore home-made recipes, add your own creations,
+        and see what's trending on FlavorHub.
+      </p>
+      <button id="heroAddBtn" class="primary-btn">+ Add New Recipe</button>
+    </div>
+
+    <!-- full image behind text (you already have CSS for this) -->
+    <div class="hero-with-image">
+      <div class="hero-overlay"></div>
+    </div>
+  </section>
+
+  <!-- ===== ADD RECIPE ===== -->
+  <section class="add-section hidden" id="addSection">
+    <button id="toggleAddFormBtn">+ Add New Recipe</button>
+
+    <form id="addRecipeForm" class="add-form hidden">
+      <div class="form-row field">
+        <label>Title</label>
+        <input id="titleInput" required />
+      </div>
+
+      <div class="form-row field">
+        <label>Ingredients</label>
+        <textarea id="ingredientsInput" required></textarea>
+      </div>
+
+      <div class="form-row field">
+        <label>Instructions</label>
+        <textarea id="instructionsInput" required></textarea>
+      </div>
+
+      <div class="form-row field">
+        <label>Image URL</label>
+        <input id="imageInput" />
+      </div>
+
+      <div class="form-row field">
+        <label>Category</label>
+        <select id="categoryInput">
+          <option value="Veg">Veg</option>
+          <option value="Non-Veg">Non-Veg</option>
+        </select>
+      </div>
+
+      <div class="form-row field">
+        <label>Tag</label>
+        <select id="tagInput">
+          <option value="Popular">Popular</option>
+          <option value="Latest">Latest</option>
+          <option value="Recommended">Recommended</option>
+        </select>
+      </div>
+
+      <button class="primary-btn small">Add Recipe</button>
+    </form>
+  </section>
+
+  <!-- ===== RECIPES SECTION ===== -->
+  <section class="recipes-section" id="recipesSection">
+    <div class="section-header">
+      <div>
+        <h2>Popular & Latest Recipes</h2>
+        <p class="section-subtitle">
+          Scroll horizontally to browse your recipes – like a slider.
+        </p>
+      </div>
+
+      <div class="chips-row">
+        <span class="chip chip-tag active" data-tag="All">All</span>
+        <span class="chip chip-tag" data-tag="Popular">Popular</span>
+        <span class="chip chip-tag" data-tag="Latest">Latest</span>
+        <span class="chip chip-tag" data-tag="Recommended">Recommended</span>
+      </div>
+    </div>
+
+    <div id="recipes" class="recipes-row"></div>
+  </section>
+
+  <!-- ===== SETTINGS PANEL (SLIDE-IN) ===== -->
+  <div id="settingsOverlay" class="settings-overlay hidden">
+    <div class="settings-panel-inner">
+      <div class="settings-header">
+        <h3>Settings</h3>
+        <button id="closeSettings">×</button>
+      </div>
+
+      <div class="settings-tabs">
+        <button class="settings-tab active" data-tab="profile">Profile</button>
+        <button class="settings-tab" data-tab="favorites">Favourites</button>
+        <button class="settings-tab" data-tab="reviews">My Reviews</button>
+      </div>
+
+      <div class="settings-body">
+        <div id="settingsProfile" class="settings-page active"></div>
+        <div id="settingsFavorites" class="settings-page"></div>
+        <div id="settingsReviews" class="settings-page"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== RECIPE MODAL OVERLAY (CENTER CARD + BLUR) ===== -->
+  <div id="recipeModalOverlay" class="recipe-modal-overlay hidden">
+    <div class="recipe-modal-card" id="recipeModalCard">
+      <!-- filled by JS -->
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      Flavor<span>Hub</span>
+    </div>
+    <div class="footer-right">
+      <span>© 2026 FlavorHub · Built with love & food</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
